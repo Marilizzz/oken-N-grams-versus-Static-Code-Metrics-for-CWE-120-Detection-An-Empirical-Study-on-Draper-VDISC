@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Percentage of validation/test functions with a near-duplicate in the training data (estimated Jaccard similarity of abstracted 3-token shingles; ``identical'' = same abstracted token sequence). Last column: percentage of CWE-120-labelled functions with a near-duplicate ($\geq 0.8$).}\label{tab:dupstats}
+\footnotesize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrrr}
+\toprule
+Training reference & Query set & Functions & Identical (\%) & Sim.\ $\geq 0.9$ (\%) & Sim.\ $\geq 0.8$ (\%) & Positives, $\geq 0.8$ (\%) \\
+\midrule
+Full training partition & Validate & 127,476 & 0.56 & 13.75 & 24.44 & 19.8 \\
+Full training partition & Test & 127,419 & 0.56 & 13.71 & 24.35 & 20.1 \\
+\\midrule
+Training sample used & Validate & 127,476 & 0.56 & 13.75 & 24.44 & 19.7 \\
+Training sample used & Test & 127,419 & 0.56 & 13.71 & 24.35 & 20.1 \\
+\bottomrule
+\end{tabular}}
+\end{table}

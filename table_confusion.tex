@@ -1,0 +1,28 @@
+\begin{table}[t]
+\centering
+\caption{Confusion counts on the test data at the validation-selected thresholds (top), and paired differences with 95\% bootstrap intervals (bottom). ``Reviewed per TP'' is the number of flagged functions that must be inspected to find one function carrying the CWE-120 label; the last column is the break-even cost ratio $\Delta$FP/$\Delta$TP (the first representation is preferable only if a missed positive costs more than this many false alarms).}\label{tab:confusion}
+\footnotesize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Configuration & TP & FP & FN & TN & Flagged & Reviewed per TP \\
+\midrule
+M1 (21 metrics) & 2,334 & 4,273 & 2,557 & 118,255 & 6,607 & 2.83 \\
+M2 (token N-grams) & 3,522 & 5,304 & 1,369 & 117,224 & 8,826 & 2.51 \\
+M3 (M1 + M2) & 3,312 & 4,519 & 1,579 & 118,009 & 7,831 & 2.36 \\
+M1s (10 structural) & 1,778 & 13,835 & 3,113 & 108,693 & 15,613 & 8.78 \\
+\bottomrule
+\end{tabular}}
+
+\vspace{2mm}
+\resizebox{0.9\linewidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+Comparison & $\Delta$TP [95\% CI] & $\Delta$FP [95\% CI] & Precision of extra alerts & Break-even cost ratio \\
+\midrule
+M2 vs.\ M1 & +1,188 [+1,106, +1,276] & +1,031 [+906, +1,155] & 0.54 & 0.9 \\
+M3 vs.\ M2 & -210 [-260, -162] & -785 [-868, -704] & nan & nan \\
+M3 vs.\ M1 & +978 [+897, +1,063] & +246 [+130, +363] & 0.80 & 0.3 \\
+\bottomrule
+\end{tabular}}
+\end{table}

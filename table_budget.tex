@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering
+\caption{Recall and precision when only the top-scoring 1\%, 2\% or 5\% of the test functions are reviewed (threshold-free view of the practical trade-off).}\label{tab:budget}
+\footnotesize
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{2}{c}{Top 1\%} & \multicolumn{2}{c}{Top 2\%} & \multicolumn{2}{c}{Top 5\%} \\
+Configuration & Recall & Precision & Recall & Precision & Recall & Precision \\
+\midrule
+M1 (21 metrics) & 0.102 & 0.390 & 0.201 & 0.385 & 0.464 & 0.356 \\
+M2 (token N-grams) & 0.119 & 0.456 & 0.226 & 0.434 & 0.554 & 0.425 \\
+M3 (M1 + M2) & 0.139 & 0.535 & 0.264 & 0.507 & 0.587 & 0.450 \\
+\bottomrule
+\end{tabular}
+\end{table}
